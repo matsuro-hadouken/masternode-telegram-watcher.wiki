@@ -34,8 +34,4 @@ You can **see in the resulting JSON** string that your new channel ID is **-1234
 
 You can now edit your Channel and **convert its type to Private**.
 
-Your Bot can still send a message to the channel using the **Channel ID** :
-
-**Send:** `https://api.telegram.org/bot123456789:AABBCCDD_abcdefghijklmnopqrstuvwxyz/sendMessage?chat_id=-1234567890123&text=TextHere`
-
-**Answer:** `{"ok":true, "result":{"message_id":2, "chat":{"id":-1234567890123, "title":"Your Channel", "username":"YourNewChannelName", "type":"channel"}, "date":1483383169, "text":"SecondMessage"}}`
+Your Bot can still send a message to the channel using the **Channel ID**
